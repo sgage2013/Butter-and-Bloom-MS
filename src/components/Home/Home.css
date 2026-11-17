@@ -1,0 +1,305 @@
+.home-container {
+  width: 100%;
+  background-color: var(--cream);
+  color: var(--espresso);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 2.5rem auto;
+}
+
+.section-badge {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--caramel);
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.section-header h2 {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: var(--espresso);
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  font-family: var(--font-body);
+  color: #6a574a;
+  font-size: 1rem;
+}
+
+.hero-section {
+  padding: 5.5rem 2rem;
+  background: 
+    linear-gradient(
+      180deg, 
+      color-mix(in srgb, var(--cream) 82%, transparent) 0%, 
+      color-mix(in srgb, var(--cream) 90%, transparent) 100%
+    ),
+    url('../../assets/bakery-frnt.jpg');
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--dusty-rose);
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(167, 123, 85, 0.1);
+  color: var(--caramel);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  line-height: 1.2;
+  color: var(--espresso);
+  margin-bottom: 1.25rem;
+}
+
+.hero-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #5c483a;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-hero-primary {
+  background-color: var(--caramel) !important;
+  color: #ffffff !important;
+  border-radius: 25px !important;
+  padding: 0.75rem 1.75rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: 0 4px 12px rgba(167, 123, 85, 0.25) !important;
+}
+
+.btn-hero-primary:hover {
+  background-color: #926947 !important;
+}
+
+.btn-hero-secondary {
+  border-color: var(--espresso) !important;
+  color: var(--espresso) !important;
+  border-radius: 25px !important;
+  padding: 0.75rem 1.75rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.btn-hero-secondary:hover {
+  background-color: rgba(99, 71, 53, 0.05) !important;
+}
+
+.seasonal-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4.5rem 2rem;
+}
+
+.seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.seasonal-card {
+  background-color: #ffffff;
+  border: 1px solid var(--dusty-rose);
+  border-radius: 16px;
+  padding: 1rem;
+  /* position: relative; */
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+.seasonal-card-img-wrapper {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--dusty-rose);
+}
+
+.seasonal-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.seasonal-card:hover .seasonal-card-img {
+  transform: scale(1.05);
+}
+
+.seasonal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(99, 71, 53, 0.08);
+}
+
+.seasonal-card-body{
+  padding: .5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: .5;
+}
+.card-meta-row {
+  display: flex;
+  margin-bottom: 0.2rem;
+}
+
+.card-badge {
+  position: static;
+  top: 1rem;
+  right: 1rem;
+  background-color: rgba(167, 123, 85, 0.12);
+  color: var(--caramel);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.card-category {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8c7362;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.seasonal-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--espresso);
+  margin-bottom: 0.5rem;
+}
+
+.seasonal-card p {
+  font-size: 0.92rem;
+  color: #6a574a;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.card-inquire-link {
+  background: none;
+  border: none;
+  color: var(--caramel);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.card-inquire-link:hover {
+  color: var(--espresso);
+}
+
+.seasonal-footer-action {
+  text-align: center;
+}
+
+.btn-view-seasonal-menu {
+  background-color: var(--espresso) !important;
+  color: #ffffff !important;
+  border-radius: 25px !important;
+  padding: 0.75rem 2rem !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+.btn-view-seasonal-menu:hover {
+  background-color: #4a3527 !important;
+}
+
+.how-it-works-section {
+  background-color: rgba(230, 213, 198, 0.3);
+  padding: 4.5rem 2rem;
+  border-top: 1px solid var(--dusty-rose);
+}
+
+.steps-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.step-card {
+  text-align: center;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid var(--dusty-rose);
+}
+
+.step-icon {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(167, 123, 85, 0.1);
+  color: var(--caramel);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem auto;
+}
+
+.step-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--espresso);
+  margin-bottom: 0.5rem;
+}
+
+.step-card p {
+  font-size: 0.92rem;
+  color: #6a574a;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .hero-section {
+    padding: 3.5rem 1.25rem;
+  }
+}

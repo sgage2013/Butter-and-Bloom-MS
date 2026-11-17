@@ -1,0 +1,281 @@
+.menu-page-container {
+  width: 100%;
+  background-color: var(--cream);
+  color: var(--espresso);
+  padding-bottom: 4rem;
+}
+
+.menu-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4rem 2rem 3rem 2rem;
+}
+
+.menu-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--caramel);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.menu-header h1 {
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
+  color: var(--espresso);
+  margin-bottom: 1rem;
+}
+
+.menu-header p {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #5c483a;
+  margin-bottom: 1.75rem;
+}
+
+.btn-menu-inquiry {
+  background-color: var(--caramel) !important;
+  color: #ffffff !important;
+  border-radius: 25px !important;
+  padding: 0.65rem 1.75rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: 0 4px 12px rgba(167, 123, 85, 0.22) !important;
+}
+
+.btn-menu-inquiry:hover {
+  background-color: #926947 !important;
+}
+
+.menu-seasonal-section {
+  max-width: 1200px;
+  margin: 0 auto 3.5rem auto;
+  padding: 2.5rem 2rem;
+  background-color: #ffffff;
+  border: 1px solid var(--dusty-rose);
+  border-radius: 20px;
+}
+
+.menu-section-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.seasonal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(167, 123, 85, 0.12);
+  color: var(--caramel);
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.menu-section-heading h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--espresso);
+}
+
+.menu-seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.menu-seasonal-card {
+  background-color: var(--cream);
+  border: 1px solid var(--dusty-rose);
+  border-radius: 14px;
+  padding: 1.4rem;
+}
+
+.seasonal-card-img-wrapper {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--dusty-rose);
+}
+
+.seasonal-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.seasonal-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  gap: 0.5rem;
+}
+
+.seasonal-category-tag {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #8c7362;
+  font-weight: 600;
+}
+
+.seasonal-badge-tag {
+  background-color: rgba(167, 123, 85, 0.15);
+  color: var(--caramel);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 10px;
+}
+
+.menu-seasonal-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--espresso);
+  margin-bottom: 0.4rem;
+}
+
+.menu-seasonal-card {
+  background-color: #ffffff;
+  border: 1px solid var(--dusty-rose);
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-seasonal-card-body {
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.menu-seasonal-card p {
+  font-size: 0.9rem;
+  color: #6a574a;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.full-menu-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.menu-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.menu-category-card {
+  background-color: #ffffff;
+  border: 1px solid var(--dusty-rose);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 4px 14px rgba(99, 71, 53, 0.04);
+  break-inside: avoid;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.category-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--espresso);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 2px solid var(--dusty-rose);
+}
+
+.menu-item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.menu-item {
+  padding-bottom: 0.9rem;
+  border-bottom: 1px dashed rgba(167, 123, 85, 0.25);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.item-name {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--espresso);
+  margin: 0 0 0.25rem 0;
+}
+
+.item-description {
+  font-size: 0.9rem;
+  color: #6a574a;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.menu-custom-callout {
+  max-width: 800px;
+  margin: 4rem auto 0 auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  background-color: rgba(230, 213, 198, 0.35);
+  border: 1px solid var(--dusty-rose);
+  border-radius: 18px;
+}
+
+.menu-custom-callout h2 {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  color: var(--espresso);
+  margin-bottom: 0.6rem;
+}
+
+.menu-custom-callout p {
+  color: #5c483a;
+  margin-bottom: 1.5rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .menu-header h1 {
+    font-size: 2.15rem;
+  }
+
+  .menu-categories-grid {
+  column-count: 2;
+  column-gap: 2rem;
+}
+
+  .menu-seasonal-section {
+    margin: 0 1rem 3rem 1rem;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .full-menu-section {
+    padding: 0 1rem;
+  }
+}
