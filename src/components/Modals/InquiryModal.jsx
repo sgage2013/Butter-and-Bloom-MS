@@ -13,9 +13,11 @@ import "./InquiryModal.css";
 
 export default function InquiryModal({ open, onClose }) {
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone: "",
     message: "",
   });
 
@@ -23,15 +25,45 @@ export default function InquiryModal({ open, onClose }) {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setIsSubmitting(true);
+
+    try {
+      const response = await fetch("https://formspree.io/f/xnpddlob", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      if (response.ok) {
+        setSubmitted(true);
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          message: "",
+        });
+      } else {
+        alert(
+          "Oops! Something went wrong sending your inquiry. Please try again.",
+        );
+      }
+    } catch (error) {
+      alert("Network error. Please check your connection and try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
   const handleReset = () => {
     setSubmitted(false);
     setFormData({
       name: "",
       email: "",
+      phone: "",
       message: "",
     });
     onClose();
@@ -117,9 +149,7 @@ export default function InquiryModal({ open, onClose }) {
                   fullWidth
                   size="small"
                 />
-                
               </div>
-
 
               <TextField
                 label="Details / Questions (e.g., flavors, ingredients, questions about pickup)"
@@ -138,8 +168,9 @@ export default function InquiryModal({ open, onClose }) {
                 fullWidth
                 endIcon={<Send size={16} />}
                 className="btn-primary-submit"
+                disabled={isSubmitting}
               >
-                Send Inquiry
+                {isSubmitting ? "Sending..." : "Send Inquiry"}
               </Button>
             </form>
           </div>
