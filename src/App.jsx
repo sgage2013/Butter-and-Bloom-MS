@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import { useState } from "react";
+import { Analytics } from "@vercel/analytics/next"
 import InquiryModal from "./components/Modals/InquiryModal";
 import Navbar from "./components/Navbar/Navbar";
 import Menu from "./components/Menu/Menu";
@@ -31,6 +32,7 @@ function App() {
       </Routes>
       <Footer onOpenInquiry={() => setModalOpen(true)} />
       <InquiryModal open={modalOpen} onClose={() => setModalOpen(false)} />
+        <Analytics />
     </div>
   );
 }
