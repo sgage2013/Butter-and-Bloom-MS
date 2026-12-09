@@ -1,6 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import { useState } from "react";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 import InquiryModal from "./components/Modals/InquiryModal";
 import Navbar from "./components/Navbar/Navbar";
 import Menu from "./components/Menu/Menu";
